@@ -2,7 +2,7 @@ Welcome to the mm2020 wiki!
 
 
 
-[Stats Added](https://github.com/jsbudge/mm2020/wiki/Stats_Added)
+[Stats Added](https://github.com/jsbudge/mm2020/wiki/Stats-Added)
 
 Elo Rankings and Optimization
 
